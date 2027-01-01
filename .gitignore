@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.o
+/bin/
+/current/bin/
+/current/raw/
+/runs/
+/data/
+/meta/
+/logs/
+/gold/
+/run/
+/graphs/*.gr
+/graphs/*.gz
+.DS_Store
