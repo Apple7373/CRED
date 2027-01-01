@@ -43,6 +43,16 @@ The selected configuration remains fixed during updates.
 
 Download the physical-distance road graphs from the [DIMACS challenge](https://www.diag.uniroma1.it/~challenge9/download.shtml). Put the decompressed files in `graphs/` using names such as `USA-road-d.NY.gr`. The experiment network codes are NY, BAY, COL, FLA, NW, NE, CAL, LKS, E, W, CTR and USA.
 
+| Experiment | Datasets | Settings |
+| --- | --- | --- |
+| Exp-1. Varying candidate density | All 12 | *k* = 20, θ ∈ {10%, 1%, 0.1%, 0.01%} |
+| Exp-2. Varying *k* | All 12 | θ = 0.1%, *k* ∈ {10, 20, 30, 40} |
+| Exp-3. Candidate updates | All 12 for `ins` and `mix`, CTR and USA for `del` | *k* = 20, θ = 0.1%. `ins` and `del` each use 10,000 operations. `mix` interleaves 5,000 insertions and 5,000 deletions. |
+| Exp-4. Index construction time and size | All 12 | Default settings (*k* = 20, θ = 0.1%, (*W*, *L*) = (512, 384)) |
+| Exp-5. Local search | All 12 | *k* = 20. Each density in Exp-1 is tested with both (*W*, *L*) = (512, 384) and (4096, 256). |
+| Exp-6. Benefits of short tables | NY, CAL, LKS, CTR, USA | CRED vs. FarMap at *k* = 20 and θ = 0.1% |
+| Exp-7. Large *k* values | CTR, USA | θ = 0.1%, *k* ∈ {20, 200, 2000, 20000}. `big` uses 1,000 insertion–deletion pairs per setting. |
+
 The following commands compile the original preprocessing and verification tools, then prepare NY.
 
 ```bash
