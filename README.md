@@ -1,6 +1,6 @@
 # CRED
 
-This repository contains the implementation and technical report for:
+This repository provides supplemental material for the following paper, including the CRED implementation, instructions for building and running experiments, and the full technical report:
 
 **When Nearby Regions Suffice: Efficient k-Nearest Neighbor Search over Dynamic Object Sets on Road Networks**
 
