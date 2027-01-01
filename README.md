@@ -1,6 +1,6 @@
 # CRED
 
-This repository provides supplemental material for the following paper, including the CRED implementation, instructions for building and running experiments, and the full technical report:
+This repository provides the CRED implementation, instructions for building the code and running the experiments, and detailed experimental results for the following paper.
 
 **When Nearby Regions Suffice: Efficient k-Nearest Neighbor Search over Dynamic Object Sets on Road Networks**
 
@@ -9,7 +9,7 @@ This repository provides supplemental material for the following paper, includin
 ¹ Beijing Institute of Technology  
 ² Shenzhen University
 
-[Technical Report (Full Version)](report/CRED-TR.pdf)
+[Supplementary Material for CRED (PDF)](CRED-Supplementary-Material.pdf)
 
 CRED supports exact k-nearest neighbor queries over a fixed road network with insertions and deletions in the candidate set.
 
