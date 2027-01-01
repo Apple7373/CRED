@@ -1,5 +1,14 @@
 # CRED
 
+This repository contains the implementation and technical report for:
+
+**When Nearby Regions Suffice: Efficient k-Nearest Neighbor Search over Dynamic Object Sets on Road Networks**
+
+**Authors:** Junshan Feng¹, Yu-Xuan Qiu¹, Weipeng Zhang², Rui Mao²
+
+¹ Beijing Institute of Technology  
+² Shenzhen University
+
 [Technical Report (Full Version)](report/CRED-TR.pdf)
 
 CRED supports exact k-nearest neighbor queries over a fixed road network with insertions and deletions in the candidate set.
